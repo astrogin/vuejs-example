@@ -1,0 +1,79 @@
+$body-bg:               #ffffff !default;
+$text-color:            #525e6b !default;
+
+$grid-columns:      12 !default;
+
+.d-flex {
+  display: flex;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.just-content-between {
+  justify-content: space-between;
+}
+
+.just-content-end {
+  justify-content: flex-end;
+}
+
+.just-content-center {
+  justify-content: center;
+}
+
+.justify-content-around {
+  justify-content: space-around;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.pl-0 {
+  padding-left: 0 !important;
+}
+.pr-0 {
+  padding-right: 0 !important;
+}
+
+.pl-20 {
+  padding-left: 20px !important;
+}
+
+.pr-20 {
+  padding-right: 20px !important;
+}
+
+.ml-20 {
+  margin-left: -20px !important;
+}
+
+.mr-20 {
+  margin-right: -20px !important;
+}
+
+.ml-10 {
+  margin-left: -10px !important;
+}
+
+.mr-10 {
+  margin-right: -10px !important;
+}
+
+.mb-10 {
+  margin-bottom: 10px !important;
+}
+
+.mb-15 {
+  margin-bottom: 15px !important;
+}
+
+.mb-20 {
+  margin-bottom: 20px !important;
+}
+
+.mb-25 {
+  margin-bottom: 25px;
+}

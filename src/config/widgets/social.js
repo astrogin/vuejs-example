@@ -1,0 +1,65 @@
+import {COMMON_DATA} from '../common-data.js';
+import {DEFAULT_WRAPPER_CONFIG} from '../grid/wrapper.js';
+
+export const DEFAULT_SOCIAL_CONFIG = {
+  'tools': ['style', 'container', 'copy', 'remove'],
+  'wrapper': DEFAULT_WRAPPER_CONFIG,
+  'text-align': 'center',
+  'margin-top': 0,
+  'margin-bottom': 0,
+  'type': 'default',
+  'opacity': 1,
+  'font-size': 50,
+  'size': 'auto',
+  'marginLock': false,
+  'distance': 4,
+  'padding': 5,
+  'border-width': {
+    'all': 0,
+    'top': 0,
+    'right': 0,
+    'bottom': 0,
+    'left': 0,
+  },
+  'border-style': 'solid',
+  'border-color': 'rgba(0, 0, 0, 1)',
+  'border-radius': {
+    'all': 0,
+    'top-right': 0,
+    'top-left': 0,
+    'bottom-right': 0,
+    'bottom-left': 0,
+  },
+  'background': {
+    'type': 'color',
+    'color': '',
+  },
+  'align': 'center',
+  'color': '#999',
+  'animation': COMMON_DATA['animation'],
+  'icons': [{
+    id: 'facebook',
+    name: 'Facebook',
+    share_text: 'Like',
+    active: true,
+  },
+  {
+    id: 'twitter',
+    name: 'Twitter',
+    share_text: 'Tweet',
+    active: true,
+  },
+  {
+    id: 'pinterest',
+    name: 'Pinterest',
+    share_text: 'Pin',
+    active: true,
+  },
+  {
+    id: 'linkedin',
+    name: 'LinkedIn',
+    share_text: 'Share',
+    active: true,
+  },
+  ],
+};

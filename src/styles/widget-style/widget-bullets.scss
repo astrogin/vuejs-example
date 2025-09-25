@@ -1,0 +1,9 @@
+.bullets-edit,
+.bullets-edit > p,
+.bullets-all * {
+  display: inline;
+}
+
+.bullets-all .fr-wrapper::after {
+  display: inline;
+}

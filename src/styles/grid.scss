@@ -1,0 +1,33 @@
+#editor-area {
+  div[class*='col-'] {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+.drop-here::after {
+  content: "Drop here";
+  color: #c4c4c4;
+  font-size: 15px;
+  display: block;
+  font-weight: bold;
+  padding: 39px 0px;
+}
+
+.box-grid {
+  border-left: 1px solid #e8e8e8;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 45px;
+  width: 100%;
+  display: flex;
+  min-height: 100vh;
+  height: calc(100% + 20px);
+  margin-bottom: -20px;
+  z-index: 0;
+  div {
+    height: 100%;
+    border-right: 1px solid #e8e8e8;
+  }
+}

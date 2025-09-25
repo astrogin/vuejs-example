@@ -1,0 +1,12 @@
+NODE_ENV=development
+DIST_PATH=./dist
+PUBLIC_PATH=https://app.launchigloo.com/dist/
+DEV_HOST=localhost
+BASE_API_URL=http://base-api.url/api/builder
+PREVIEW_URL=http://ig.app/preview/
+BASE_API_OLD_URL=http://base-api-old.url/api/
+FB_APP_ID=2522422771316806
+FB_XFBML=false
+FB_VERSION=v2.10
+CDN_URL=https://static.launchigloo.com/dfodbcppd/image/upload/
+DB_URL=http://dashboard.v3.launchigloo.com/

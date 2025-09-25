@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="31" viewBox="0 0 48 31">
+<defs>
+    <style>
+      .cls-1 {
+        fill: #c4c4c4;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M3628.65,1912.81l11.95,19.45h0l5.97-6.48,12.43,16.21h-47.99Zm22.67,2.53a4.305,4.305,0,1,1-4.3-4.33A4.321,4.321,0,0,1,3651.32,1915.34Z" transform="translate(-3611 -1911)"/>
+</svg>

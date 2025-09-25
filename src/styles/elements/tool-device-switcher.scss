@@ -1,0 +1,57 @@
+//checkbox-viewport
+.select-viewport {
+  label {
+    display: inline-block;
+    width: 52px;
+    margin-bottom: 0;
+    height: 52px;
+    position: relative;
+    font-weight: bold;
+  }
+
+  .control__btn-checkbox {
+    width: 52px;
+    height: 52px;
+    border: 0;
+    padding: 8px 0;
+    padding-left: 0 !important;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .control__btn-checkbox:after {
+    content: '';
+  }
+
+  .control .control__btn-checkbox:after {
+    width: 52px;
+    height: 52px;
+    border: 0;
+    padding: 8px 0;
+    padding-left: 0 !important;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .control .control__btn-viewport-tablet {
+    background: #000 url('~assets/img/table-default.svg') center no-repeat;
+
+    &.selected, &:after, &:hover {
+      background: #000 url('~assets/img/table-active.svg') center no-repeat;
+    }
+  }
+  .control__btn-viewport-mobile {
+    background: #000 url('~assets/img/mobile-default.svg') center no-repeat;
+
+    &.selected, &:after, &:hover {
+      background: #000 url('~assets/img/mobile-active.svg') center no-repeat;
+    }
+  }
+  .control__btn-viewport-desktop {
+    background: #000 url('~assets/img/desktop-default.svg') center no-repeat;
+
+    &.selected, &:after, &:hover {
+      background: #000 url('~assets/img/desktop-active.svg') center no-repeat;
+    }
+  }
+
+}

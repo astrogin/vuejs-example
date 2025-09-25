@@ -1,0 +1,61 @@
+{
+  "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true,
+    "node": true
+  },
+  "extends": [
+    "eslint:recommended",
+    "plugin:vue/essential",
+    "airbnb-base"
+  ],
+  "rules": {
+    "require-jsdoc": "off",
+    "indent": ["error", 2, { "SwitchCase": 1 }],
+    "eqeqeq": "warn",
+    "no-shadow": ["error", {"allow": ["state", "getters"]}],
+    "no-param-reassign": ["error", {"props": true, "ignorePropertyModificationsFor": ["state", "payload"]}],
+    "import/no-unresolved": 0,
+    "vue/attribute-hyphenation": [
+      "error",
+      "always"
+    ],
+    "vue/html-end-tags": "error",
+    "vue/html-indent": [
+      "error",
+      2
+    ],
+    "vue/html-self-closing": "error",
+    "vue/require-default-prop": "error",
+    "vue/require-prop-types": "error",
+    "vue/attributes-order": "error",
+    "vue/html-quotes": [
+      "error",
+      "double"
+    ],
+    "vue/order-in-components": "error"
+  },
+  "overrides": [
+    {
+      "files":[
+        "*.vue"
+      ],
+      "rules": {
+        "indent": ["off"],
+        "vue/script-indent": ["error", 2, {
+          "baseIndent": 1,
+          "switchCase": 0,
+          "ignores": []
+        }]
+      }
+    }
+  ],
+  "settings": {
+    "import/resolver": {
+       "node": {
+          "paths": ["src"]
+        }
+    }
+  }
+}

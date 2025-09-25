@@ -1,0 +1,102 @@
+.elementStyle {
+  .es_subs {
+    background: #000;
+  }
+}
+
+.element-select {
+  .element-select__title.is-active>.el-collapse-item__header .el-collapse-item__header__arrow {
+    transform: rotate(270deg);
+  }
+}
+
+#rb_left .element-select {
+  background: #fff;
+  border-bottom: 0 solid #dcdcdc;
+
+  .modal-sidebar__settings-item {
+    border: none;
+  }
+
+  .el-collapse-item:last-child {
+    margin-bottom: -2px;
+  }
+}
+
+.element-select__title {
+  position: relative;
+  border-top: none;
+  border-bottom: 2px solid #dcdcdc;
+
+  &:before {
+    content: '';
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    top: 20px;
+    left: 15px;
+  }
+
+  .modal-sidebar__settings-item {
+    font-size: 16px;
+    font-family: 'Titillium Web', sans-serif;
+    color: #000;
+    text-transform: none;
+    font-weight: 500;
+  }
+
+  .el-collapse-item__header {
+    padding: 18px 58px 18px;
+    padding-right: 90px;
+    line-height: 20px;
+    font-size: 17px;
+    font-family: "UltimaPro-Regular";
+    color: #000;
+    text-transform: uppercase;
+  }
+
+  .el-collapse-item__header__arrow {
+    display: block;
+    position: absolute;
+    right: 6px;
+    top: 28px;
+    transform: rotate(90deg);
+
+    &:before {
+      content: "\E602";
+      color: #c3c3c3;
+    }
+  }
+
+  &:hover .el-collapse-item__header__arrow:before {
+    color: #34d9e9;
+  }
+}
+$elementBlocks: text, image, contact, menublock, other, ready;
+
+@each $elementBlock in $elementBlocks {
+  .element-select_#{$elementBlock}:before {
+    background: #34d9e9 url('~assets/images/#{$elementBlock}.svg') center no-repeat;
+  }
+}
+
+.element-select__icon {
+  width: 95px;
+  cursor: pointer;
+  text-align: center;
+
+  & > img {
+    margin-bottom: 5px;
+  }
+
+  &:hover > img {
+    filter: brightness(0);
+    transition: 0.2s all;
+  }
+}
+
+.element-select__block {
+  display: flex;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,42 @@
+import {COMMON_DATA} from '../common-data.js';
+
+export const DEFAULT_COLUMM_CONFIG = {
+  'animation': COMMON_DATA['animation'],
+  'tools': ['animation', 'style'],
+  'padding-top': 0,
+  'padding-bottom': 0,
+  'padding-right': 0,
+  'padding-left': 0,
+  'text-align': 'center',
+  'background': {
+    'type': 'none',
+    'color': '',
+    'gradient_color_first': '',
+    'gradient_color_second': '',
+    'gradient_color_direction': 'horizontal',
+    'image': '',
+    'image_fit': 'cover',
+    'image_position': 'center center',
+    'image_repeat': 'no-repeat',
+  },
+  'color-alpha': 0,
+  'box-shadow': {...COMMON_DATA['box-shadow']},
+  'box-shadow-title': 'Column',
+  'border-width': {
+    'all': 0,
+    'top': 0,
+    'right': 0,
+    'bottom': 0,
+    'left': 0,
+  },
+  'border-style': 'solid',
+  'border-color': 'rgba(0, 0, 0, 1)',
+  'border-radius': {
+    'all': 0,
+    'top-right': 0,
+    'top-left': 0,
+    'bottom-right': 0,
+    'bottom-left': 0,
+  },
+  'proportionsPadding': false,
+};

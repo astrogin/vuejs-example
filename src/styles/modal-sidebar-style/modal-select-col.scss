@@ -1,0 +1,200 @@
+.modal_select-col {
+  background: #23232e;
+  position: relative;
+  padding-bottom: 10px;
+  width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  -webkit-clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  .modal-title {
+    background: #23232e;
+    text-align: center;
+    font-family: "UltimaPro-Regular";
+    color: #fff;
+    font-weight: bold;
+  }
+  h4.modal-title span,
+  .select-padding_title,
+  .select-width_title {
+    color: #fff;
+    font-size: 19px;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+  }
+  .select-width_title {
+    margin-bottom: 7px;
+  }
+  .modal-body {
+    padding-left: 0;
+    padding-top: 28px;
+    overflow: visible;
+  }
+  hr {
+    border-top: 2px solid #474753;
+    width: calc(100% + 70px);
+    margin-left: -30px;
+  }
+  .select-width {
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    span {
+      padding: 10px 30px;
+      border-left: 2px solid #474753;
+      cursor: pointer;
+      transition: color .1s;
+      &:first-child {
+        border: none;
+      }
+      &.selected {
+        color: #34d9e9;
+      }
+    }
+  }
+  .row-width-switch {
+    margin-top: 10px;
+    display: flex;
+    min-height: 37px;
+    .option {
+      display: flex;
+      align-items: center;
+      padding: 0px 35px;
+      &:first-child {
+        justify-content: flex-end;
+        border-right: 2px solid $gray;
+      }
+      h4 {
+        margin: 0px 35px;
+        cursor: pointer;
+        &:hover,
+        &.selected {
+          color: #34d9e9;
+        }
+      }
+    }
+  }
+}
+
+.modal-dialog {
+  width: 397px;
+}
+
+.select-col {
+  display: flex;
+  justify-content: space-between;
+  font-size: 17px;
+  font-weight: bold;
+  color: #fff;
+  span {
+    width: 30px;
+    font-family: 'Titillium Web', sans-serif;
+    transition: font-size .1s;
+    &:hover,
+    &.is-active {
+      color: #34d9e9;
+      font-size: 30px;
+      cursor: pointer;
+    }
+  }
+}
+
+.box-switch {
+  display: flex;
+  margin: 0px auto;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.switch_off {
+  text-transform: uppercase;
+  margin-right: 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.switch__on {
+  text-transform: uppercase;
+  margin-left: 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.switch-active {
+  color: #34d9e9;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 19px;
+  flex: 0 0 auto;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #666669;
+  border-radius: 16px;
+  transition: .4s;
+  cursor: pointer;
+  &:before {
+    position: absolute;
+    content: "";
+    color: #dfe3e8;
+    font-weight: 800;
+    text-align: center;
+    padding-top: 3.5px;
+    padding-right: 1px;
+    font-size: 9px;
+    top: 0px;
+    height: 19px;
+    width: 20px;
+    bottom: 4px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 2px 3px 0 rgba(38, 41, 51, 0.12), 0 0 2px 0 rgba(38, 41, 51, 0.04);
+    transition: .25s;
+    transform: translateX(-20px);
+    right: 6px;
+  }
+}
+
+input:checked+.slider {
+  &:before {
+    transform: translateX(0px);
+    right: 0px;
+  }
+  background: #34d9e9;
+}
+
+.col-create {
+  background: #ffffff;
+  font-size: 15px;
+  font-family: "UltimaPro-Regular";
+  color: rgb(35, 35, 46);
+  font-weight: bold;
+  text-transform: uppercase;
+  height: 43px;
+  width: 200px;
+  margin: 20px auto;
+  line-height: 1;
+  border: none;
+  padding: 0;
+  clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+  -webkit-clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+}

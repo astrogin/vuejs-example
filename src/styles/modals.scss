@@ -1,0 +1,222 @@
+.modal-xl {
+  width: 1066px !important;
+}
+
+.modal.in.dark-back {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.igloo-modal-tint {
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+}
+
+.igloo-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.igloo-modal-image {
+  background: #fefefe;
+  max-width: 95%;
+  display: inline-block;
+  >img {
+    width: 100%;
+  }
+}
+
+.igloo-modal-iframe {
+  position: relative;
+  width: 70%;
+  height: 0;
+  padding-bottom: 40%;
+  margin: 15% auto;
+  &>iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.igloo-modal-fallback {
+  background: white;
+  color: black;
+  font-size: 25px;
+  padding: 10%;
+  line-height: 25px;
+}
+
+.save-as-template {
+  width: 445px !important;
+  padding: 54px 62px 40px 51px !important;
+  .box-modal-published__title {
+    margin-bottom: 26px;
+    max-width: 100%;
+    color: #23232e;
+    b {
+      color: #d73c2a;
+    }
+  }
+  .modal-body {
+    padding: 0;
+    label {
+      width: auto;
+      font-size: 16px;
+      color: #8e8e8e;
+      font-weight: 400;
+      height: auto;
+      font-family: 'Titillium Web', sans-serif;
+    }
+    input {
+      color: #34d9e9;
+    }
+    .btn-published {
+      max-width: 128px;
+      margin-top: 36px;
+      margin-bottom: 0px;
+      &:disabled {
+        opacity: 0.4;
+      }
+    }
+  }
+}
+
+.select_template {
+  height: 647px;
+  display: flex;
+  .leftbar {
+    background-color: #fefefe;
+    width: 295px;
+    padding-left: 20px;
+    padding-right: 10px;
+    .search {
+      margin-top: 25px;
+      margin-bottom: 10px;
+      position: relative;
+      input {
+        padding-right: 30px;
+      }
+      i {
+        position: absolute;
+        right: 5px;
+        top: 8px;
+        font-size: 20px;
+        color: #dcdcdc;
+        &:hover {
+          cursor: pointer;
+          color: #000;
+        }
+      }
+    }
+    .section_selector {
+      .item {
+        line-height: 48px;
+        font-size: 20px;
+        font-weight: 600;
+        &:hover {
+          background-color: #e8e8e8;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+  .rightbar {
+    background-color: #e8e8e8;
+    padding-top: 107px;
+    padding-left: 20px;
+    padding-right: 15px;
+    padding-bottom: 23px;
+    min-width: 770px;
+    position: relative;
+    .iframe-wrap {
+      width: 735px;
+      height: 475px;
+      overflow: hidden;
+      iframe {
+        width: 1290px;
+        height: 815px;
+        -ms-zoom: 0.57;
+        -moz-transform: scale(0.57);
+        -moz-transform-origin: 0 0;
+        -o-transform: scale(0.57);
+        -o-transform-origin: 0 0;
+        -webkit-transform: scale(0.57);
+        -webkit-transform-origin: 0 0;
+      }
+    }
+    .error {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      &.loadingmsg {
+        position: absolute;
+        top: 0px;
+      }
+    }
+    .actions {
+      display: flex;
+      width: 100%;
+      justify-content: flex-end;
+      .modal__btn-save {
+        width: 210px;
+        height: 40px;
+        padding: 0;
+        display: flex;
+        font-size: 12px;
+        justify-content: center;
+        align-items: center;
+        span {
+          height: 10px;
+        }
+        i {
+          font-size: 24px;
+          margin-right: 15px;
+        }
+        &:hover {
+          i {
+            color: #34d9e9;
+          }
+        }
+      }
+      .btn-save {
+        height: 40px;
+        text-transform: uppercase;
+        font-size: 12px;
+        &>span {
+          line-height: 14px;
+        }
+      }
+    }
+    .section_preview {
+      width: 728px;
+      height: 465px;
+      margin-bottom: 10px;
+      border: none;
+      opacity: 1;
+      transition: all .2s;
+      &.loading {
+        opacity: 0;
+      }
+    }
+  }
+  .section_selector {
+    .item {
+      border-bottom: 1px solid #e8e8e8;
+    }
+  }
+}

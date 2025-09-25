@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+dist/
+dist-host/
+dist-embed/
+npm-debug.log
+yarn-error.log
+.idea/
+.env
+src/config.js
+/yarn.lock
+.vscode/
+package-lock.json

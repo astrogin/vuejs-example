@@ -1,0 +1,117 @@
+//general
+.animation {
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+}
+
+.animation:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  -webkit-transform: scaleX(0);
+  transform: scaleX(0);
+  -webkit-transform-origin: 50%;
+  transform-origin: 50%;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+
+.animation:hover,
+.animation:focus,
+.animation:active {
+  color: white;
+}
+
+.animation:hover:before,
+.animation:focus:before,
+.animation:active:before {
+  -webkit-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+//create-col
+.btn-col-create-animation:before {
+  background: #34d9e9;
+}
+
+.btn-col-create-animation:hover,
+.btn-col-create-animation:focus,
+.btn-col-create-animation:active {
+  color: #fff;
+}
+
+//viewport
+@keyframes viewport {
+  from {
+    width: 0;
+  }
+  to {
+    width: 156px;
+  }
+}
+
+//viewport
+@keyframes grids {
+  from {
+    width: 0;
+  }
+  to {
+    width: 259px;
+  }
+}
+
+//viewport
+@keyframes library {
+  from {
+    width: 0;
+  }
+  to {
+    width: 120px;
+  }
+}
+
+// Editor modals
+@keyframes modal-animation-enter {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes modal-animation-leave {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+
+.modal-animation-enter-active {
+  transition: all .2s ease;
+  animation-name: modal-animation-enter;
+  animation-duration: 0.2s;
+}
+
+.modal-animation-leave-active {
+  transition: all .2s ease;
+  animation-name: modal-animation-leave;
+  animation-duration: 0.2s;
+}

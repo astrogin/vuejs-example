@@ -1,0 +1,153 @@
+.menu-item {
+  border-bottom: 2px solid #dcdcdc;
+  margin: 0 -20px;
+  padding: 0 0 20px 20px;
+}
+
+.btn_circle-close {
+  display: none;
+  background: url('~assets/img/item-close.svg');
+  width: 13px;
+  height: 13px;
+}
+
+.menu-box-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  color: rgb(142, 142, 142);
+  padding: 0 20px;
+  margin-left: -20px;
+  width: calc(100% + 20px);
+  cursor: pointer;
+
+  &:hover  {
+     background: #ededed;
+     color: #000;
+
+    .btn_circle-close {
+      display: block;
+    }
+  }
+}
+
+.btn-add-menu-item {
+  border: 2px solid #dcdcdc;
+  border-radius: 5px;
+  background: none;
+  font-size: 16px;
+  font-family: 'Titillium Web', sans-serif;
+  color: #8e8e8e;
+  font-weight: bold;
+  position: relative;
+  height: 30px;
+  line-height: 12px;
+  width: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.add-menu-item__icon {
+  display: block;
+  width: 12px;
+  margin-right: 8px;
+  top: 12px;
+  height: 12px;
+  background: url('~assets/img/add-item.svg');
+}
+
+.subitem__title {
+  display: block;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  font-family: 'Titillium Web', sans-serif;
+  color: rgb(142, 142, 142);
+  &:hover {
+    color: #000;
+  }
+}
+
+.menu-items > .btn-add-menu-item {
+  color: #fff;
+  background-color: #8e8e8e;
+  border: 2px solid #8e8e8e;
+}
+
+.dropdown_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 16px;
+  font-family: 'Titillium Web', sans-serif;
+  color: rgb(142, 142, 142);
+  position: relative;
+
+  &:before {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 1px;
+    left: 0;
+    top: 16px;
+    background: #c4c4c4;
+  }
+
+  &:hover {
+    background: #ededed;
+
+    .btn_circle-close {
+      display: block;
+    }
+
+    .subitem__title {
+      color: #000;
+    }
+  }
+}
+
+
+.dropdown_item-select {
+  flex-direction: column;
+  background: #ededed;
+
+  .btn_circle-close {
+    display: none;
+  }
+
+  &:hover {
+    .btn_circle-close {
+      display: none;
+    }
+  }
+
+  .subitem__title {
+    color: #000;
+  }
+}
+
+.menu-list-item {
+  position: relative;
+
+  &:before {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    background: #c4c4c4;
+    z-index: 10;
+  }
+
+  &:last-child:before {
+    height: 50%;
+  }
+}
+
+.menu-list-item .el-select > .el-input > .el-input__inner {
+  padding-left:  5px !important;
+}

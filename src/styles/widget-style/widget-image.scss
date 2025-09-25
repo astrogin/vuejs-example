@@ -1,0 +1,61 @@
+.btn-widget-img {
+  font-size: 40px;
+  line-height: 1;
+  font-family: "UltimaPro-Regular";
+  color: rgb(35, 35, 46);
+  text-transform: uppercase;
+  text-align: left;
+  width: 200px;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin: 0 auto;
+  max-width: 100%;
+
+  b {
+    display: inline-block;
+    font-weight: normal;
+    color: #ff3522;
+    margin-right: 10px;
+  }
+
+  i {
+    display: inline-block;
+    width: 48px;
+    height: 30px;
+    background: url('~assets/img/widget-upload-img.svg');
+
+    &.btn-widget-icon {
+      width: 37px;
+      height: 36px;
+      background: url('~assets/img/select-icon-img.svg');
+    }
+  }
+
+  span {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Titillium Web', sans-serif;
+    color: rgb(142, 142, 142);
+    text-transform: none;
+  }
+}
+
+.btn-widget-img-no-text {
+  font-size: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 5px;
+}
+
+.btn-widget-icon__img {
+  display: flex;
+  align-items: center;
+
+  b {
+    height: 31px;
+  }
+}

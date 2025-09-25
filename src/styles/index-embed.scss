@@ -1,0 +1,47 @@
+@import 'bootstrap/pre-customizations';
+@import '~bootstrap-sass/assets/stylesheets/bootstrap-sprockets';
+@import 'bootstrap/main';
+
+@import 'fonts';
+@import 'variables';
+
+@import 'bem/guides-mixins';
+@import 'bem/blocks';
+@import 'bem/elements';
+@import 'bem/layouts';
+@import 'bem/mixins';
+
+
+@import 'igloo-old/icons';
+@import 'igloo-old/style';
+
+@import 'general';
+@import 'page-start';
+@import 'menu-right';
+@import 'grid';
+@import 'animation';
+@import 'alerts';
+@import 'utils';
+@import 'modals';
+
+@import 'fa5/fontawesome';
+
+// elements
+@import 'elements/color-picker';
+@import 'elements/checkbox';
+
+// widget
+@import 'widget-style/widget-social';
+@import 'widget-style/widget-image';
+@import 'widget-style/widget-video';
+@import 'widget-style/widget-slideshow';
+@import 'widget-style/widget-facebook';
+@import 'widget-style/widget-email';
+@import 'widget-style/widget-menu';
+@import 'widget-style/widget-custom';
+@import 'widget-style/widget-divider';
+@import 'widget-style/widget-bullets';
+@import 'widget-style/widget-timer';
+
+// Form
+@import 'form-button-themes/index';

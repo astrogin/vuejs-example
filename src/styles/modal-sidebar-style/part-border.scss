@@ -1,0 +1,39 @@
+.input-width-border {
+  display: flex;
+  align-items: center;
+
+  &.with-color > input {
+    height: 40px;
+  }
+
+  &.with-color > .unit {
+    height: 40px;
+    line-height: 45px;
+    margin-right: 5px;
+  }
+
+  &.with-select {
+    // padding-right: 5px;
+    max-width: 50%;
+  }
+}
+
+.input-width-border > input {
+  border-bottom: 0;
+  min-width: 40px;
+  height: 21px;
+  text-align: right;
+  padding-bottom: 2px;
+
+  &:focus {
+    border: none;
+  }
+
+  /* Chrome/Opera/Safari, Firefox 19+, IE 10+, Firefox 18- */
+  &::-webkit-input-placeholder, &::-moz-placeholder, &:-ms-input-placeholder, &:-moz-placeholder {
+    font-size: 20px;
+    font-family: 'Titillium Web', sans-serif;
+    color: rgb(158, 159, 159);
+    font-weight: normal;
+  }
+}

@@ -1,0 +1,18 @@
+image: node:6.9.4
+
+pipelines:
+  #default:
+  #  - step:
+  #      script:
+  #        - npm i -g eslint
+  #        - npm i -g eslint-plugin-import
+  #        - npm i -g eslint-config-airbnb-base
+  #        - npm i -g eslint-plugin-vue
+  #        - eslint --ext .js --ext .vue src/
+  branches:  # Pipelines that run automatically on a commit to a branch
+    master:
+      - step:
+          name: Deploy
+          deployment: test
+          script:
+            - ssh dev@165.227.68.117 'cd /usr/share/nginx/vue-igloo-editor-new-ui; git pull origin master; npm install; npm run go-prod'

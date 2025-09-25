@@ -1,0 +1,39 @@
+.btn-widget-video {
+  font-size: 40px;
+  line-height: 1;
+  font-family: "UltimaPro-Regular";
+  color: rgb(35, 35, 46);
+  text-transform: uppercase;
+  text-align: left;
+  width: 200px;
+  max-width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin: 0 auto;
+
+  b {
+    display: inline-block;
+    font-weight: normal;
+    color: #ff3522;
+    margin-right: 10px;
+  }
+
+  span {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Titillium Web', sans-serif;
+    color: rgb(142, 142, 142);
+    text-transform: none;
+  }
+}
+
+.btn-widget-icon__video {
+  display: inline-block;
+  align-items: center;
+  width: 40px;
+  height: 32px;
+  background: url('~assets/img/video-img.svg');
+}

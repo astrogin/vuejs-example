@@ -1,0 +1,31 @@
+ul.countdown {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  text-align: center;
+  width: 100%;
+}
+
+ul.countdown li {
+  display: inline-block;
+}
+
+.timer-wrap {
+  flex-wrap: wrap;
+}
+
+.timer-wrap li {
+  width: 100%;
+}
+
+.timer-wrap .cd-sep {
+  display: none !important;
+}
+
+.cd-num {
+  background: transparent;
+}
+
+.cd-lbl {
+  background: transparent;
+}

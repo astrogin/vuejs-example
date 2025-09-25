@@ -1,0 +1,555 @@
+
+html {
+    height: 100%;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0px;
+    line-height: 14px;
+}
+
+body {
+    min-height: 100%;
+}
+
+.el_text, .el_text h1, .el_text h2, .el_text h3, .el_text h4, .el_text h5, .el_text h6 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+
+.bg_overlay {
+    background-image: url(../images/dots-overlay.png);
+    background-repeat: repeat;
+    position:absolute;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+}
+
+.video_wrapper {
+    height: 0;
+    padding-bottom: 75.11%;
+    position: relative;
+    overflow: hidden;
+    z-index:1;
+}
+.video_wrapper.widescreen {
+    padding-bottom: 56.25%;
+}
+.video_wrapper.ultrawidescreen {
+    padding-bottom: 40.25%;
+}
+
+.video_wrapper embed, .video_wrapper iframe, .video_wrapper object, .video_wrapper video {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.html5_video {
+    width: 100%!important;
+    height: auto!important;
+}
+
+/* BRIGHTNESS */
+.brightup:hover {
+    -webkit-filter: brightness(1.1);
+    filter: brightness(1.1);
+}
+
+
+/* CONTEST */
+
+#contest_overlay {
+    display:none;
+    visibility:hidden;
+    opacity:0;
+    position: fixed;
+    left:0;
+    right:0;
+    top:0;
+    bottom:0;
+    background: rgba(0,0,0,0.9);
+    z-index:10000;
+}
+
+#contest_popup {
+    display:none;
+    position: fixed!important;
+    visibility:hidden;
+    opacity:0;
+    width:900px;
+    margin-left:-450px;
+    height:500px;
+    margin-top:-250px;
+    background:#ECE7C9;
+    color: #444;
+    top:50%;
+    left:50%;
+    z-index:11000;
+    text-align:center;
+    padding-top: 60px;
+    font-family: 'Open Sans';
+    font-weight: 300;
+    border-radius: 6px;
+}
+
+#contest_popup.yvideo {
+    height:700px;
+    margin-top:-350px;
+}
+
+.cp_title {
+    font-size: 18px;
+    line-height: 22px;
+    margin-top:20px;
+}
+.cp_title.yvideo {
+    margin-top:0px;
+}
+
+.cp_video {
+    margin-top: 30px;
+}
+
+.cp_input {
+    margin-top:50px;
+}
+.cp_input.yvideo {
+    margin-top:30px;
+}
+
+.cp_input input {
+    border: none;
+    background: #fff;
+    width: 700px;
+    padding: 35px 50px;
+    font-size: 24px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 300;
+}
+
+.cp_share {
+    margin-top:30px;
+}
+.cp_share.yvideo {
+    margin-top:10px;
+}
+
+.cp_share_wrap {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    opacity: 1;
+}
+
+.sh_item {
+    display: inline-block;
+    text-align: center;
+    overflow: hidden;
+    font-weight: 100;
+    width: 70px;
+    height: 70px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.sh_item2 {
+    display: inline-block;
+    text-align: center;
+    overflow: hidden;
+    font-weight: 100;
+    width: 70px;
+    height: 70px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.sh_icon {
+    line-height: 70px;
+    font-size: 35px;
+    font-size: 31px;
+}
+
+.sh_text {
+    line-height: 70px;
+    font-size: 29px;
+}
+
+.cp_button {
+    background: #DF5A35;
+    color: #fff;
+    padding: 30px 0px;
+    border-radius: 6px;
+    text-align: center;
+    width: 310px;
+    display: inline-block;
+    margin-top: 26px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.cp_close {
+    position: absolute;
+    top: 7px;
+    right: 9px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+#contest_results {
+    display:none;
+    position: fixed!important;
+    visibility:hidden;
+    opacity:0;
+    width:900px;
+    margin-left:-450px;
+    height:560px;
+    margin-top:-280px;
+    background:#ECE7C9;
+    top:50%;
+    left:50%;
+    z-index:11000;
+    text-align:center;
+    padding-top: 60px;
+    font-family: 'Open Sans';
+    color: #444;
+    font-weight: 300;
+}
+
+.cs_title {
+    font-size: 24px;
+}
+
+
+.cs_close {
+    position: absolute;
+    top: 7px;
+    right: 9px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.cs_points_description {
+    font-size: 18px;
+    margin-top:90px;
+}
+
+.cs_points {
+    font-size: 50px;
+    margin-top:30px;
+}
+
+.cs_rank_description {
+    font-size: 18px;
+    margin-top:70px;
+}
+
+.cs_rank {
+    font-size: 50px;
+    margin-top:30px;
+}
+
+#contest_results_icon {
+    position: fixed!important;
+    visibility:hidden;
+    opacity:0;
+    width: 66px;
+    height: 66px;
+    line-height: 66px;
+    font-size: 59px;
+    background: red;
+    color: #444;
+    bottom: 10px;
+    border-radius: 50%;
+    z-index: 4000;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgba(0,0,0,.4);
+}
+
+#contest_results_icon img {
+    width:70%;
+}
+
+
+
+
+/* VIDEO PAGE BG */
+
+video#bgvid {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -100;
+    -ms-transform: translateX(-50%) translateY(-50%);
+    -moz-transform: translateX(-50%) translateY(-50%);
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+    -webkit-background-size:cover;
+    -moz-background-size:cover;
+    -o-background-size:cover;
+    background-size:cover;
+    opacity:0;
+}
+
+video#bgvid::-webkit-media-controls {
+    display:none !important;
+}
+
+video#bgvid::-webkit-media-controls-start-playback-button {
+    display: none !important;
+}
+
+
+/* YOUTUBE VIDEO PAGE BG */
+.video-background {
+    background: #000;
+    position: fixed;
+    top: 0; right: 0; bottom: 0; left: 0;
+    z-index: -99;
+}
+.video-foreground,
+.video-background iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+@media (min-aspect-ratio: 16/9) {
+    .video-foreground { height: 300%; top: -100%; }
+}
+@media (max-aspect-ratio: 16/9) {
+    .video-foreground { width: 300%; left: -100%; }
+}
+
+#tubular-container {
+    z-index: 0!important;
+}
+
+#tubular-shield {
+    z-index: 0!important;
+}
+
+#page_bg_video{
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+
+
+/* POPUPS */
+
+.eb_popup_wrapper {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0px;
+    right: 0px;
+    background: rgba(0,0,0,0.8);
+    z-index: 6000;
+    display: none;
+    opacity:0;
+}
+
+.eb_popup {
+    position: fixed;
+    top:50%;
+    left:50%;
+    background:#fff;
+    border-radius: 10px;
+    z-index: 7000;
+    display: none;
+    opacity:0;
+}
+
+.eb_popup_inside {
+    position: absolute;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+}
+
+.eb_popup_close {
+    position: absolute;
+    top: -13px;
+    right: -13px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+    background: #000;
+    width: 30px;
+    height: 30px;
+    line-height: 27px;
+    text-align: center;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: -1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.eb_popup_close:hover {
+    background:#333;
+}
+
+.eb_popup_close i {
+    margin-left: 1px;
+}
+
+/* DROPDOWN */
+.ig_dd {
+    list-style:none;
+    margin:0;
+}
+
+.ig_dd > li, .ig_dd > li > a{
+    display:inline-block;
+    *display:inline;
+    zoom:1;
+    text-decoration:none;
+}
+
+.stacked > li{
+    display:list-item;
+}
+
+.stacked > li > a{
+    display:block;
+    cursor: pointer;
+}
+
+
+
+.flyout, .flyout-alt{
+    position:relative;
+}
+
+.flyout-content {
+    /* Position the flyouts off-screen. This is typically better than `display:none;`. */
+    position:absolute;
+    top:100%;
+    left:-99999px;
+    /**
+     * Even though they are out of document flow, lots of nested flyouts can
+     * eventually force scroll bars to appear as they become taller than the viewport.
+     * We can undo this effect by giving them zero height.
+     */
+    height:0;
+    overflow:hidden;
+    margin:0;
+    padding:0;
+}
+
+/**
+ * Bring the flyouts into view when you hover their parents.
+ * Two different types of flyout; ‘regular’ (`.flyout`) and ‘alternative’ (`.flyout-alt`).
+ */
+/* Regular flyouts sit all the way from the top, flush left. */
+.flyout:hover > .flyout-content{
+    left:0;
+}
+/* Alternative flyouts sit all the way from the left, flush top. */
+.flyout-alt:hover > .flyout-content{
+    top:0;
+    left:100%;
+}
+.flyout:hover > .flyout-content,
+.flyout-alt:hover > .flyout-content{
+    /* Give the flyouts their height back once they come into view. */
+    height:auto;
+    overflow:visible;
+}
+
+
+
+
+/* MOBILE NAV */
+.mobnav-open {
+    display: inline-block;
+    line-height: 0px;
+    cursor: pointer;
+    overflow: hidden;
+    -webkit-transition: background-color 200ms linear;
+    -moz-transition: background-color 200ms linear;
+    -o-transition: background-color 200ms linear;
+    -ms-transition: background-color 200ms linear;
+    transition: background-color 200ms linear;
+}
+
+.mobnav-open div {
+    display: inline-block;
+    width: 100%;
+    -webkit-transition: background-color 200ms linear;
+    -moz-transition: background-color 200ms linear;
+    -o-transition: background-color 200ms linear;
+    -ms-transition: background-color 200ms linear;
+    transition: background-color 200ms linear;
+}
+
+.mobnav {
+    position: fixed;
+    z-index: 9999;
+    top:0;
+    bottom:100%;
+    left:0px;
+    right:0px;
+    overflow: hidden;
+    text-align: center;
+    -webkit-transition: bottom 0.6s ease-in-out;
+    -moz-transition: bottom 0.6s ease-in-out;
+    -o-transition: bottom 0.6s ease-in-out;
+    -ms-transition: bottom 0.6s ease-in-out;
+    transition: bottom 0.6s ease-in-out;
+}
+
+.mobnav_inside {
+    display: inline-block;
+    padding-bottom: 100px;
+}
+
+.mobnav_ul, .mobnav_ul ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.mobnav_ul ul {
+    margin-left: 30px;
+}
+
+.mobnav_ul li {
+    margin: 0;
+    clear: both;
+    float: left;
+}
+
+.mobnav_ul li a {
+    clear: both;
+    float: left;
+    display:inline-block;
+    *display:inline;
+    zoom:1;
+    text-decoration:none;
+    cursor: pointer;
+}

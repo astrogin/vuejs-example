@@ -1,0 +1,92 @@
+.btn-widget-slideshow {
+  font-size: 40px;
+  line-height: 1;
+  font-family: "UltimaPro-Regular";
+  color: rgb(35, 35, 46);
+  text-transform: uppercase;
+  text-align: left;
+  width: 290px;
+  max-width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin: 0 auto;
+
+  b {
+    display: inline-block;
+    font-weight: normal;
+    color: #ff3522;
+    margin-right: 10px;
+    vertical-align: top;
+  }
+
+  i {
+    display: inline-block;
+    width: 48px;
+    height: 30px;
+
+    &.btn-widget-slideshow_icon {
+      width: 43px;
+      height: 43px;
+      background: url('~assets/img/widget-slide.svg');
+    }
+  }
+
+  span {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Titillium Web', sans-serif;
+    color: rgb(142, 142, 142);
+    text-transform: none;
+    margin-top: -12px;
+  }
+}
+
+.slick-dotted.slick-slider {
+  margin-bottom: 0 !important;
+}
+
+.carousel:not(.slick-initialized) > div {
+  display: none;
+}
+
+.carousel:not(.slick-initialized) > div:first-child {
+  display: block;
+}
+
+.carousel-dots {
+  position: relative !important;
+  bottom: 0 !important;
+  margin-top: var(--dots-position) !important;
+  padding-bottom: 4px !important;
+}
+
+.carousel-dots > li > button:before {
+  content: '' !important;
+  width: var(--dots-size) !important;
+  height: var(--dots-size) !important;
+  border-radius: var(--dots-type) !important;
+  background: var(--dots-off-color) !important;
+  border: var(--dots-off-border-color) var(--dots-off-border-width) solid;
+}
+
+.carousel-dots > li.slick-active > button:before {
+  background: var(--dots-on-color) !important;
+  border: var(--dots-on-border-color) var(--dots-on-border-width) solid;
+}
+
+.carousel-dots li {
+  width: var(--dots-size) !important;
+  height: var(--dots-size) !important;
+  margin-right: var(--dots-distance) !important;
+}
+
+.carousel-dots li:last-child {
+  margin-right: 0 !important;
+}
+
+.slick-dots button:before {
+  opacity: 1 !important;
+}

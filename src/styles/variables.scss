@@ -1,0 +1,37 @@
+// Colors
+$white: #fff;
+$whiteAlt: #dfe3e8;
+$white07: rgba(255, 255, 255, 0.7);
+$whiteD: #dcdcdc;
+$whiteXD: #c1c2c2;
+
+$greenL: #56C098;
+
+$orange: #f79700;
+$redL: rgb(255, 61, 38);
+$red: #ff3522;
+
+$blue: #34d9e9;
+$blueD: #33b7cf;
+$blueXD: #1f97f4;
+$blueXXD: #2180e2;
+$shadowBlue: rgba(52, 217, 233, 0.1);
+
+$darkBlue01: rgba(48, 121, 244,.1);
+$darkBlue03: rgba(48, 121, 244,.3);
+$darkBlue05: rgba(48, 121, 244,.5);
+
+$grayL: #666669;
+$gray: #525e6b;
+$grayD: #474753;
+$grayText: #8e8e8e;
+
+$blackL: #23232e;
+$blackAlt: rgb(35, 35, 46);
+$black: #000;
+// Fonts
+
+
+// Hex filter
+// #34d9e9
+$color-34d9e9: invert(25%) sepia(69%) saturate(494%) hue-rotate(139deg) brightness(93%) contrast(97%);

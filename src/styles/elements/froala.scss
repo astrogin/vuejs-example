@@ -1,0 +1,73 @@
+.cwr {
+  position: relative;
+}
+
+.cwr-toolbar {
+  position: absolute;
+  top: -43px;
+  width: 100%;
+}
+
+.fr-box.fr-basic .fr-element {
+  padding: 0px !important;
+  overflow-x: unset !important;
+  color: inherit !important;
+}
+
+.fr-wrapper {
+  background: transparent !important;
+}
+
+.fr-popup, .fr-toolbar {
+  z-index: 1000000 !important;
+  background: #23232e !important;
+  border-top-color: #23232e !important;
+  border-radius: 0 !important;
+}
+
+.fr-toolbar .fr-command.fr-btn,
+.fr-popup .fr-command.fr-btn,
+.fr-popup .fr-input-line input[type=text],
+.fr-popup .fr-input-line textarea,
+.fr-popup .fr-checkbox span,
+.fr-popup .fr-input-line input.fr-not-empty+label,
+.fr-popup .fr-input-line textarea.fr-not-empty+label,
+.fr-popup .fr-action-buttons button.fr-command,
+.fr-popup .fr-checkbox-line label {
+  color: white !important;
+}
+
+.fr-desktop .fr-command:hover, .fr-desktop .fr-command:focus {
+  color: #69d6e6 !important;
+  background: inherit !important;
+
+  > i {
+    font-size: 16px !important;
+    margin: 10px !important;
+  }
+}
+
+.fr-toolbar .fr-command.fr-btn.fr-active,
+.fr-popup .fr-command.fr-btn.fr-active,
+.fr-popup .fr-input-line input.fr-not-empty:focus+label,
+.fr-popup .fr-input-line textarea.fr-not-empty:focus+label {
+  color: #69d6e6 !important;
+}
+
+.fr-popup .fr-input-line {
+  & > label {
+    background: transparent !important;
+  }
+}
+
+.fr-popup .fr-checkbox span {
+  border-color: white !important;
+}
+
+.fr-popup .fr-checkbox input:checked+span {
+  background: white !important;
+}
+
+.fr-popup .fr-checkbox input:checked+span svg > path {
+  fill: black !important;
+}

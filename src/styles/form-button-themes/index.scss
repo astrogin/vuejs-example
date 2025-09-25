@@ -1,0 +1,84 @@
+/*!
+ *
+ * bttn.css - https://ganapativs.github.io/bttn.css
+ * Version - 0.2.4
+ *
+ * Licensed under the MIT license - http://opensource.org/licenses/MIT
+ *
+ * Copyright (c) 2016 Ganapati V S (@ganapativs)
+ * Modified by Sarir
+ */
+
+.bttn-block {
+  width: 100%;
+}
+
+.bttn,
+.bttn-lg,
+.bttn-md,
+.bttn-sm,
+.bttn-xs {
+  color: var(--theme-color1);
+  margin: 0;
+  padding: 0;
+  border-width: 0;
+  border-color: transparent;
+  background: transparent;
+  font-weight: 400;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+}
+
+.bttn-lg {
+  padding: 8px 15px;
+  font-size: 24px;
+  font-family: inherit;
+}
+
+.bttn-lg > .sub {
+  margin-top: 5px;
+  font-size: 20px;
+}
+
+.bttn-md {
+  font-size: 20px;
+  font-family: inherit;
+  padding: 5px 12px;
+}
+
+.bttn-md > .sub {
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+.bttn-sm {
+  padding: 4px 10px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.bttn-sm > .sub {
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.bttn-xs {
+  padding: 3px 8px;
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.bttn-xs > .sub {
+  font-size: 8px;
+}
+
+@import 'default';
+@import 'unite';
+@import 'float';
+@import 'pill';
+@import 'material';
+@import 'slant';
+@import 'minimal';
+@import 'bordered';
+@import 'simple';

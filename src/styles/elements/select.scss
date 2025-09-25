@@ -1,0 +1,27 @@
+.element-box-select {
+  &.border-type {
+    .el-input__prefix {
+      height: 40px;
+      line-height: 40px;
+    }
+    .el-input__inner {
+      color: white !important;
+    }
+  }
+  .el-input__inner {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 16px;
+    font-weight: 400 !important;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    word-wrap: normal;
+    padding-right: 25px;
+  }
+  .el-input__suffix {
+    right: 0px;
+    width: 20px;
+  }
+}

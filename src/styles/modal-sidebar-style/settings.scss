@@ -1,0 +1,89 @@
+.settings__title-page {
+  border-bottom: 2px solid #34d9e9;
+  margin-bottom: 25px;
+}
+
+.settings__section__choose-device {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  &.embded {
+    margin-top: 0px;
+    justify-content: space-around;
+  }
+  .device {
+    opacity: 0.4;
+    &.device-active,
+    &:hover {
+      opacity: 1;
+    }
+    &.device-active {
+      .checkbox-label>span {
+        border: 11px solid #34d9e9;
+      }
+    }
+    .checkbox-label>span {
+      border-radius: 100px;
+    }
+  }
+}
+
+
+.device {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  cursor: pointer;
+
+  .device__img {
+    display: block;
+    margin: 0 auto;
+    height: 29px;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+  }
+
+  &.device-active {
+    .device__title {
+      color: #34d9e9;
+    }
+
+    .device__img-desktop {
+      background: url('~assets/img/desktop-active.png');
+    }
+    .device__img-tablet {
+      background: url('~assets/img/tablet-active.png');
+    }
+    .device__img-mobile {
+      background: url('~assets/img/mobile-active.png');
+    }
+  }
+}
+
+.device__title {
+  font-size: 14px;
+  font-family: 'Titillium Web', sans-serif;
+  color: rgb(35, 35, 46);
+  display: block;
+}
+
+
+
+.device__img-desktop {
+  width: 41px;
+  height: 26px;
+  background: url('~assets/img/desktop.png');
+}
+
+.device__img-tablet {
+  width: 21px;
+  height: 31px;
+  background: url('~assets/img/tablet.png');
+}
+
+.device__img-mobile {
+  width: 17px;
+  height: 29px;
+  background: url('~assets/img/mobile.png');
+}

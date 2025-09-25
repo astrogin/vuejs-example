@@ -1,0 +1,68 @@
+@charset "UTF-8";
+.bttn-bordered {
+  margin: 0;
+  padding: 0;
+  border-width: 0;
+  border-color: transparent;
+  background: transparent;
+  font-weight: 400;
+  cursor: pointer;
+  position: relative;
+  font-size: 20px;
+  font-family: inherit;
+  padding: 5px 12px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: transparent;
+  color: #fff;
+  -webkit-transition: all 0.3s cubic-bezier(0.02, 0.01, 0.47, 1);
+  transition: all 0.3s cubic-bezier(0.02, 0.01, 0.47, 1);
+}
+.bttn-bordered.bttn-xs {
+  padding: 3px 8px;
+  font-size: 12px;
+  font-family: inherit;
+}
+.bttn-bordered.bttn-sm {
+  padding: 4px 10px;
+  font-size: 16px;
+  font-family: inherit;
+}
+.bttn-bordered.bttn-md {
+  font-size: 20px;
+  font-family: inherit;
+  padding: 5px 12px;
+}
+.bttn-bordered.bttn-lg {
+  padding: 8px 15px;
+  font-size: 24px;
+  font-family: inherit;
+}
+.bttn-bordered.bttn-color {
+  color: var(--theme-color);
+  opacity: 1;
+}
+
+.bttn-bordered.bttn-color:before,
+.bttn-bordered.bttn-color:hover:before,
+.bttn-bordered.bttn-color:focus:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 1px solid;
+  border-radius: 4px;
+}
+
+.bttn-bordered.bttn-color:before {
+  border-color: var(--theme-color);
+  opacity: 0.4;
+}
+
+.bttn-bordered.bttn-color:hover:before,
+.bttn-bordered.bttn-color:focus:before {
+  border-color: var(--theme-color);
+  opacity: 0.7;
+}

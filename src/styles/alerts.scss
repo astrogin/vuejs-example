@@ -1,0 +1,27 @@
+.alert {
+  position: fixed;
+  top: 70px;
+  left: 50%;
+  width: 40%;
+  line-height: 40px;
+  z-index: 1000000;
+  padding: 0;
+  height: 40px;
+  
+  > div {
+    position: relative;
+    left: -50%;
+    text-align: center;
+    font-size: 20px;
+  }
+}
+
+.alert-success {
+  background: #37d9e9;
+  color: black;
+}
+
+.alert-error {
+  background: red;
+  color: black;
+}

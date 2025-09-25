@@ -1,0 +1,57 @@
+.box-modal-exit__message {
+  font-size: 18px;
+  font-family: 'Titillium Web', sans-serif;
+  color: rgb(35, 35, 46);
+  font-weight: bold;
+  line-height: 1.1;
+  text-align: left;
+}
+
+.box-modal-exit {
+  min-width: 500px;
+  position: relative;
+
+  & > .b-settings {
+    padding-left: 50px;
+    padding-top: 50px;
+    padding-right: 40px;
+    padding-bottom: 50px;
+  }
+
+  &:after {
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 0;
+    border-bottom: 40px solid rgba(31,234,255,0.1);
+    border-left: 40px solid transparent;
+    bottom: 0;
+    right: 0;
+  }
+}
+
+.box-modal-exit__buttons {
+  display: flex;
+  max-width: 80%;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+
+.box-modal-exit__button {
+  border: none;
+  width: 130px;
+  height: 40px;
+  background: #c5c5c5;
+  font-size: 12px;
+  font-family: "UltimaPro-Regular";
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  margin-right: 10px;
+  text-transform: uppercase;
+  clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+  -webkit-clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+
+  &.active {
+    background: #ff3522;
+  }
+}

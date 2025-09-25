@@ -1,0 +1,24 @@
+#editor-area {
+  &.resolution__mode {
+    padding-top: 50px;
+    width: 100%;
+    margin: 0 auto;
+    display:flex;
+  }
+  &.container-fluid {
+    padding-left: 0px;
+    padding-right: 0px;
+    height: 100%;
+    min-height: 100vh;
+  }
+  -webkit-transition: max-width .2s, box-shadow .2s;
+  transition: max-width .2s, box-shadow .2s;
+  // min-height: 100vw;
+
+  // box-shadow: black 0px 0px 0px 100vw;
+  & > .b-layout:first-child {
+    width: 100%;
+    -webkit-transition: width .2s;
+    transition: width .2s;
+  }
+}

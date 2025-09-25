@@ -1,0 +1,46 @@
+import {COMMON_DATA} from '../common-data.js';
+import {DEFAULT_WRAPPER_CONFIG} from '../grid/wrapper.js';
+
+export const DEFAULT_ICON_SELECTOR_CONFIG = {
+  'tools': ['action', 'image', 'container', 'copy', 'remove'],
+  'wrapper': DEFAULT_WRAPPER_CONFIG,
+  'action': COMMON_DATA['action'],
+  'iconClass': '',
+  'color_type': 'single',
+  'color-alpha': 100,
+  'padding': 5,
+  'border-width': {
+    'all': 0,
+    'top': 0,
+    'right': 0,
+    'bottom': 0,
+    'left': 0,
+  },
+  'box-shadow': {...COMMON_DATA['box-shadow']},
+  'border-style': 'solid',
+  'border-color': 'rgba(0, 0, 0, 1)',
+  'border-radius': {
+    'all': 0,
+    'top-right': 0,
+    'top-left': 0,
+    'bottom-right': 0,
+    'bottom-left': 0,
+  },
+  'background': {
+    'type': 'none',
+    'color': '#000',
+    'gradient_color_first': '#000',
+    'gradient_color_second': '#fff',
+    'gradient_color_direction': 'horizontal',
+  },
+  'color': '#7f7a7a',
+  'font-size': 100,
+  'opacity': 1,
+  'text-align': 'center',
+  'margin-top': 0,
+  'margin-bottom': 0,
+  'display': 'inline-flex',
+  'align-items': 'center',
+  'justify-content': 'center',
+  'animation': COMMON_DATA['animation'],
+};
